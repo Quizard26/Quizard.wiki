@@ -4,7 +4,7 @@ To fix this, I added an online quiz using [Quizard](https://quizard.app/), the t
 
 The difference was immediate. People began clicking, answering questions, and waiting excitedly for results, so the site felt alive.
 
-Why Quizard is the Best Quiz Maker
+## Why Quizard is the Best Quiz Maker
 
 I tried lots of quiz tools while looking for one that worked well. Some were too hard to use, others didn't let me change much. Then I found Quizard, and it was different from the start.
 
@@ -12,7 +12,7 @@ Quizard has a simple design and easy features. As a [quiz maker](https://quizard
 
 I love how flexible it is. It works for scored quizzes or ones that match results to answers. It keeps everything looking pro while making my work flow better.
 
-Making Personality Quizzes People Want to Share
+## Making Personality Quizzes People Want to Share
 
 Out of all quiz types, personality quizzes get the most action. People love learning about their traits, likes, or hidden talents. When done right, they feel personal and enjoyable.
 
@@ -20,7 +20,7 @@ A good quiz tool lets me link results to answer patterns. This makes each quiz f
 
 A smart quiz maker handles the behind-the-scenes stuff like logic and scores automatically. This keeps [personality quizzes](https://quizard.app/personality-quizzes) fun without stressing out the maker.
 
-What I Learned from Sarthaks eConnect
+## What I Learned from Sarthaks eConnect
 
 In my school-related work, I used Sarthaks eConnect. It's great for students who want to talk about subjects and get answers. It helps with sharing knowledge and focused learning chats.
 
@@ -28,7 +28,7 @@ But when I wanted to make interactive quizzes instead of just discussions, I nee
 
 Each tool has its job, and knowing that helped me pick the right ones for my plans.
 
-How a Pro Quiz Maker Changed Everything
+## How a Pro Quiz Maker Changed Everything
 
 After I started adding quizzes regularly, I noticed big changes in how people behaved. Engagement jumped up when I combined online quizzes with my regular posts.
 
